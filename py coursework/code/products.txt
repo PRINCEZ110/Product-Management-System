@@ -1,0 +1,6 @@
+& C:/Users/acer/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/acer/OneDrive/Desktop/py coursework/main.py",2,3,3,3
+nvidia,mediatech,10,20000,nepal
+p,p,p,p,p
+3,3,2,2,2
+2,2,2,2,2,rfoe,ffwfe,rff,wfe,r
+bhibhui,vguvy79u,vgy9cv,g y8c, gyt8iy
